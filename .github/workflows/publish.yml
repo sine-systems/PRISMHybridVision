@@ -67,9 +67,18 @@ jobs:
           cache-to: type=gha,mode=max
 
       # -----------------------------------------------------------
-      # SIGNING PHASE
+      # SIGNING & VERIFICATION PHASE
       # -----------------------------------------------------------
       - name: Sign the published Docker image
         run: |
           echo "Signing PRISM Hybrid Vision image tagged with: ${{ steps.meta.outputs.tags }}"
-          cosign sign --yes "${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}@${{ steps.build-and-push.outputs.digest }}"
+          LOWER_IMAGE=$(echo "${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}" | tr '[:upper:]' '[:lower:]')
+          cosign sign --yes "${LOWER_IMAGE}@${{ steps.build-and-push.outputs.digest }}"
+
+      - name: Verify the signed Docker image
+        run: |
+          LOWER_IMAGE=$(echo "${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}" | tr '[:upper:]' '[:lower:]')
+          cosign verify \
+            --certificate-identity-regexp="^https://github.com{{ github.repository }}/.github/workflows/.*" \
+            --certificate-oidc-issuer="https://githubusercontent.com" \
+            "${LOWER_IMAGE}@${{ steps.build-and-push.outputs.digest }}"

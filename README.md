@@ -208,9 +208,7 @@ PRISM is designed and documented by a solo audio hardware designer. What started
 
 ## Firmware
 
-A C++20 production panner that renders a mono source to a **17-channel 9.2.6 speaker bed** (9 bed speakers, two LFE feeds, and six height speakers). It provides a compact producer UI for azimuth, elevation, distance, and spread, plus per-output trim and two shelving filters for room correction.
-
-This project sends PCM through PipeWire. It does **not** create Dolby Atmos ADM metadata or a Dolby-encoded master; Dolby encoding and certified rendering require Dolby's licensed tooling. Route the PipeWire node to a correctly configured 17-channel / 9.2.6 endpoint or monitoring graph.
+The firmware is the main brain and controlling code for the Software of PRISM's Microcontrollers.
 
 ### Build
 

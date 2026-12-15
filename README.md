@@ -199,7 +199,7 @@ PRISM Hybrid Vision is a digital-analog recording console that combines digital 
 
 ## What You Get*
 
-* Brand Placement: Your logo or name will be featured on the PRISM console, documentation, and on the KV designs website.
+* Brand Placement: Your logo or name will be featured on the PRISM console, documentation, and on the PRISM website.
 * Public credit, Named as a partner/sponsor in the spec doc, repo, and any demo material.
 * Early Access, First look at working prototypes, and input on features that affect your use case.
 

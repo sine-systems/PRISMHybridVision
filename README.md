@@ -31,6 +31,9 @@ PRISM Hybrid Vision is a digital-analog recording console that combines digital 
 >[!CAUTION]
 > This project is under active development. Bugs are expected.
 
+>[!IMPORTANT]
+> CAD renderings are not available yet, due to hardware limitations. See [ISSUES](ISSUES.md) for more details.
+
 ## Overview
 
 <img width="1583" height="873" alt="fullconsoleupdated" src="https://github.com/user-attachments/assets/3b5649b9-1e93-4f56-ad8e-8ef2774e5395" />

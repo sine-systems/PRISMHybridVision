@@ -208,6 +208,9 @@ PRISM is designed and documented by a solo audio hardware designer. What started
 
 ## Firmware
 
+> [!NOTE]
+> Some Firmware and software (DAW_PROJECT, Atmos_Panner) are placeholders, or showcases, depricated, and will be re-coded once hardware is aquired.
+
 The firmware is the main brain and controlling code for the Software of PRISM's Microcontrollers.
 
 ### Build
